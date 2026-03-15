@@ -1,0 +1,21 @@
+1️⃣ First: Get Your API Key
+
+Go to:
+
+https://newsapi.org
+
+
+Steps:
+
+Create free account
+
+Go to API Keys
+
+Copy your key
+
+Example:
+
+API_KEY=abc123xyz
+
+put API_KEY in .env file
+API_KEY=your_api_key
